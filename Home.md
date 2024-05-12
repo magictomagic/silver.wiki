@@ -7,6 +7,7 @@ dockge - portainer
        - miniflux
        - alist 挂载s3/r2
        - npm
+       - https://github.com/anyproto/any-sync-dockercompose
 
        - xray 翻墙
        - tailscale
