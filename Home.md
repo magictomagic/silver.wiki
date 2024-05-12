@@ -15,3 +15,5 @@ dockge - portainer
       
 idea远程开发 组件下载
 ```
+
+https://github.com/moby/swarmkit
