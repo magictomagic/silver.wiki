@@ -1,3 +1,6 @@
+`cd /etc/nginx/conf.d`
+`/etc/init.d/nginx restart`
+
 ```nginx
 server {
             listen 8443 ssl;
