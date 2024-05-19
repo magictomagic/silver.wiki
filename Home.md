@@ -17,3 +17,11 @@ idea远程开发 组件下载
 ```
 
 https://github.com/moby/swarmkit
+
+统一日志管理平台：
+e.g.
+```
+volumes:
+  - ./logs/nginx:/var/log/nginx
+```
+随便在某台机器某个目录映射一个（映射到某个外部硬盘比较好）日志，最好可以在前端低代码可直接看
