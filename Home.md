@@ -25,3 +25,6 @@ volumes:
   - ./logs/nginx:/var/log/nginx
 ```
 随便在某台机器某个目录映射一个（映射到某个外部硬盘比较好）日志，最好可以在前端低代码可直接看
+
+密码管理 https://github.com/dani-garcia/vaultwarden
+自建聊天 https://doc.voce.chat/zh-cn/
