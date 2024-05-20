@@ -18,7 +18,8 @@ idea远程开发 组件下载
 
 https://github.com/moby/swarmkit
 
-统一日志管理平台：
+统一日志管理：Grafana Loki 和 Promtail
+容器健康状态监控：
 e.g.
 ```
 volumes:
